@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Applications"
+  short_description: "Build Go applications with the standard library"
+  default_prompt: "Use $go-applications to design this Go application with standard packages."

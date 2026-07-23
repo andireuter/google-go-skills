@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Performance"
+  short_description: "Measure and optimize Go runtime performance"
+  default_prompt: "Use $go-performance to measure and optimize this Go performance problem."

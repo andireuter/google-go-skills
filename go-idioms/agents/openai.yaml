@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Idioms"
+  short_description: "Write and review idiomatic, maintainable Go"
+  default_prompt: "Use $go-idioms to review and improve this Go code idiomatically."

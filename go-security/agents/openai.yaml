@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Security"
+  short_description: "Harden Go code, dependencies, and cryptography"
+  default_prompt: "Use $go-security to assess and harden this Go security concern."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Language"
+  short_description: "Design correct Go language and concurrency code"
+  default_prompt: "Use $go-language to implement or explain this Go language problem correctly."

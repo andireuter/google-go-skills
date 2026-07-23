@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Testing"
+  short_description: "Design reliable Go tests, fuzzers, and benchmarks"
+  default_prompt: "Use $go-testing to create or improve this Go testing workflow."

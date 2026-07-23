@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Toolchain"
+  short_description: "Build and inspect Go projects with official tools"
+  default_prompt: "Use $go-toolchain to diagnose or perform this Go toolchain workflow."

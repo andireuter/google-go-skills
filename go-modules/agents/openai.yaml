@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Modules"
+  short_description: "Manage Go modules, dependencies, and releases"
+  default_prompt: "Use $go-modules to resolve this Go module or dependency task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Upgrades"
+  short_description: "Upgrade Go code and manage version compatibility"
+  default_prompt: "Use $go-upgrades to plan and validate this Go version upgrade."
