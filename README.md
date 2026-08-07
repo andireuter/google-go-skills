@@ -1,2 +1,3 @@
-# google-go-skills
-Skills for developing with Google Go
+# Google Go skills
+
+Skills for developing with Google Go.
