@@ -1,0 +1,2 @@
+skills-ref @ https://github.com/agentskills/agentskills/archive/f130f348f502d9804278a617f86929846896d2e9.zip#subdirectory=skills-ref
+strictyaml==1.7.3
