@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1](https://github.com/andireuter/google-go-skills/compare/v1.0.0...v1.0.1) (2027-01-02)
+
+### License
+
+* Correct the MIT copyright notice to credit [Andreas Reuter](https://github.com/andireuter) ([#3](https://github.com/andireuter/google-go-skills/pull/3)). The license terms and all nine Go skills are unchanged.
+
 ## 1.0.0 (2027-01-01)
 
 
